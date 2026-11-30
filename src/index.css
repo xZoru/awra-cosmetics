@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base { :root { --font-serif: "Bodoni Moda"; --font-sans: "DM Sans"; } }
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body { @apply bg-ivory font-sans text-plum antialiased overflow-x-hidden; }
+h1, h2, h3 { @apply font-serif font-normal text-bur; line-height: 1.02; letter-spacing: -0.01em; }
+:focus-visible { outline: 2px solid #913461; outline-offset: 3px; }
+
+.pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-berry px-8 py-4 font-medium text-white shadow-[0_12px_30px_-10px_rgba(145,52,97,.6)] transition-colors hover:bg-bur disabled:opacity-50; }
+.pill-ghost { @apply bg-transparent text-bur shadow-none ring-1 ring-bur hover:bg-bur hover:text-white; }
+.pad-x { @apply px-5 md:px-[6vw]; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .word { opacity: 1 !important; }
+}
