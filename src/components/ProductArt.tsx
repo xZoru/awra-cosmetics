@@ -2,7 +2,7 @@ import type { PType } from "@/lib/products";
 
 const artByType: Record<PType, { src: string; alt: string }> = {
   jar: { src: "/products_no_bg/air-blush.png", alt: "AWRA Air Blush" },
-  drop: { src: "/products_no_bg/serum-foundation.png", alt: "AWRA Serum Foundation" },
+  drop: { src: "/products_no_bg/lip-mousse.png", alt: "AWRA Lip Mousse" },
   tube: { src: "/products_no_bg/aqua-milky-sunscreen.png", alt: "AWRA Aqua Milky Sunscreen" },
   tub: { src: "/products_no_bg/cream-blush.png", alt: "AWRA Cream Blush" },
   spf: { src: "/products_no_bg/sunstick.png", alt: "AWRA Sunstick" },
